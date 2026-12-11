@@ -1,0 +1,15 @@
+{
+  "descripcion": "Direcciones y contactos de comunidades/condominios clientes, para no depender de capturas de WhatsApp sueltas.",
+  "comunidades": [
+    {
+      "nombre": "Com. Cond. Alto Santa Isabel Torre I",
+      "rut": "56.078.560-7",
+      "direccion": "Santa Isabel 95, Santiago",
+      "contacto": "Melany Rojas Bugueño",
+      "correo": "mayordomoaltosantaisabel@gmail.com",
+      "telefono": "22 634 8970",
+      "giro": "Administración de condominios",
+      "origen_dato": "Cotización Ref. 3509, 30-11-2026"
+    }
+  ]
+}
